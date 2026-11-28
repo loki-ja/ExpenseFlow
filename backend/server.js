@@ -37,7 +37,8 @@ app.use("/api/savings-goals", savingsGoalRoutes);
 
 // Test route
 app.get("/", (req, res) => {
-    res.send("Personal Expense Tracker API is running!");
+  console.log("ROOT ROUTE EXECUTED");
+  res.status(200).send("Personal Expense Tracker API is running!");
 });
 
 // MongoDB Connection
