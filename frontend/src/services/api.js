@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "https://expenseflow-k4gg.onrender.com/api",
+    baseURL: "https://expenseflow-k4qg.onrender.com/api",
 });
 
 API.interceptors.request.use((config) => {
